@@ -7,7 +7,7 @@ Electrical Engineering student at IIT Delhi, working across software, machine le
 | [Clearway](https://github.com/keshavmittaliitd/Clearway) | Predicts aircraft conflicts exactly and suggests safe fixes | Python |
 | [Song genre from lyrics](Predicting_Song_Genre.ipynb) | Text classifier that predicts a song's genre | Python, TF-IDF, LinearSVC |
 | [Speedometer and overspeed warning](speedometer.v) | Digital speedometer for an FPGA | Verilog |
-| [Torque vectoring and traction control](VDCMittal.slx) | Control model for an electric race car | MATLAB Simulink |
+| [Torque vectoring and traction control](VDCMittal.slx) | Preliminary Control model for an electric race car | MATLAB Simulink |
 | [BSPD](BSPD.slx) and [TSAL Green](TSAL_Green.slx) | Safety circuits for an electric race car | MATLAB Simulink |
 | [Line follower robot](Line_follower_robot.ino) | Robot that follows a line on its own | Arduino, IR and colour sensors |
 | [Weight hauler](Weight_hauler.ino) | Motorised hauling system with sensor feedback | Arduino, CAD, gear design |
