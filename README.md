@@ -33,7 +33,7 @@ A digital speedometer in Verilog, built from RTL modules and synchronous state m
 ### [Line follower robot](Embedded/Line_follower_robot.ino)
 
 An Arduino UNO robot that navigates on its own using IR and colour sensors. It uses PID control to stay on the line and a state machine to decide what to do next.
-![Line follower robot on the track](PASTE-YOUR-DRIVE-LINK-HERE)
+![Line follower robot on the track](https://drive.google.com/drive/folders/1aF3Is7GXAm4-Lz93IsoRF-9ppzVvwSjv?usp=drive_link)
 
 ### [Weight hauler](Embedded/Weight_hauler.ino)
 
