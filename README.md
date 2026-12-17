@@ -22,7 +22,21 @@ Verified against an independent brute-force checker on 10,000 random scenarios (
 
 ### [Song genre from lyrics](Software/Predicting_Song_Genre.ipynb)
 
-Classifies songs by genre using only their lyrics. The text is cleaned, turned into TF-IDF features and classified with LinearSVC.
+Predicts a song's genre, out of 10, using only its lyrics. The text is turned into TF-IDF features and classified with a linear SVM. Tested on 51,950 songs.
+
+| Test | Accuracy |
+| --- | --- |
+| Always guessing the most common genre | 43.9% |
+| **Model, on artists it has never seen** | **49.9%** |
+| Same model, with the same artists in training and testing | 56.3% |
+
+**What I found:** a random split made the model look about 6 points better than it is, because it was partly recognising artists instead of genres. Keeping each artist on one side gives the honest score.
+
+**The trade-off:** the model gives small genres extra weight. In a validation run, removing that weight raised accuracy from 48.7% to 62.4%, but macro F1, which counts every genre equally, fell from 0.25 to 0.19.
+
+Data: [Multi-Lingual Lyrics for Genre Classification](https://www.kaggle.com/datasets/mateibejan/multilingual-lyrics-for-genre-classification) by Matei Bejan.
+
+
 
 ## Digital design and embedded systems
 
