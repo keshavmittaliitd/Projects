@@ -1,6 +1,12 @@
-## Clearway: Air Traffic Conflict Detection Engine
+# Engineering Projects
 
-Predicts when aircraft will get too close, by solving for the exact time, and suggests safe fixes.
-Verified against a brute-force checker on 10,000 random scenarios with zero disagreements.
-
-**Python** · [View project](https://github.com/keshavmittaliitd/Clearway)
+| Project | What it does | Tools |
+| --- | --- | --- |
+| [Clearway](https://github.com/keshavmittaliitd/Clearway) | Predicts aircraft conflicts exactly and suggests safe fixes | Python |
+| Song genre prediction | ... | Python, [libraries used] |
+| BSPD | Brake System Plausibility Device for ... | Simulink |
+| TSAL | Tractive System Active Light logic for ... | Simulink |
+| VDC | ... | Simulink |
+| Speedometer | ... | Verilog |
+| Line follower robot | ... | Arduino |
+| Weight hauler | ... | Arduino |
