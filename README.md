@@ -38,6 +38,7 @@ An Arduino UNO robot that navigates on its own using IR and colour sensors. It u
 ### [Weight hauler](Embedded/Weight_hauler.ino)
 
 A mechanical hauling system that combines CAD modelling, shaft and gear-train power transmission, and automated control with sensor feedback.
+[Weight Hauler](https://drive.google.com/drive/folders/1YDue-0aRGAV1yfYwM7951nlrHVEfSnxk?usp=sharing)
 
 ## Formula Student electric car
 
